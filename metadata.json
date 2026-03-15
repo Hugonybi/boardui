@@ -1,0 +1,7 @@
+{
+  "name": "AI Modular Canvas",
+  "description": "A modular canvas supporting text streaming, SVG generation, and direct AI editing.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
